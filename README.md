@@ -8,7 +8,7 @@ Static GitHub Pages site for VaultX (no build step, no add-on code on this branc
 | `features.html` | Autofill, generator, vault, Security Center, sync & backups, import/export, unlock, productivity |
 | `passkeys.html` | VaultX as passkey provider, passkey inventory |
 | `security.html` | Encryption model, defense in depth, audits |
-| `install.html` | Firefox, Chromium, Firefox for Android, build from source, Google Drive setup |
+| `install.html` | Firefox and Firefox for Android ([addons.mozilla.org](https://addons.mozilla.org/en-US/firefox/addon/vaultx/)), Chromium, build from source, Google Drive setup |
 | `privacy.html` | Privacy policy |
 
 Assets: `assets/css/site.css` (light/dark design system), `assets/js/site.js` (theme, nav, reveal,

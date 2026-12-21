@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VaultX — Install</title>
-<meta name="description" content="Install VaultX on Firefox, Chrome and other Chromium browsers, or Firefox for Android — or build it from source.">
+<meta name="description" content="Install VaultX from Firefox Add-ons (addons.mozilla.org) on Firefox, Chrome and other Chromium browsers, or Firefox for Android — or build it from source.">
 <meta name="theme-color" content="#4f46e5">
 <meta property="og:title" content="VaultX — Install">
 <meta property="og:description" content="Install VaultX on Firefox, Chrome and other Chromium browsers, or Firefox for Android — or build it from source.">
@@ -49,11 +49,13 @@
     </div>
     <div class="tab-panel" role="tabpanel" id="p-firefox" aria-labelledby="firefox">
       <div class="steps">
-        <div class="card step"><h3>Get the package</h3><p>Download the Firefox build (<code>vaultx-*-firefox.zip</code>) from the latest release, or build it from source.</p></div>
-        <div class="card step"><h3>Install</h3><p>Open <code>about:addons</code> → ⚙ → <b>Install Add-on From File…</b> and choose the package. For testing, use <code>about:debugging</code> → <b>Load Temporary Add-on</b>.</p></div>
+        <div class="card step"><h3>Open Firefox Add-ons</h3><p>Go to <a href="https://addons.mozilla.org/en-US/firefox/addon/vaultx/" rel="noopener">VaultX on addons.mozilla.org</a> — the official Mozilla store, signed and reviewed by Mozilla.</p></div>
+        <div class="card step"><h3>Add to Firefox</h3><p>Click <b>Add to Firefox</b>, then <b>Add</b>. Updates install automatically.</p></div>
         <div class="card step"><h3>Pin &amp; create your vault</h3><p>Pin VaultX to the toolbar, choose where your vault lives and pick a master password.</p></div>
       </div>
+      <div class="btn-row" style="margin-top:18px"><a class="btn btn--primary" href="https://addons.mozilla.org/en-US/firefox/addon/vaultx/" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>Add to Firefox</a></div>
       <p style="margin-top:18px">Requires Firefox 140 or later. VaultX declares Firefox's data-collection consent: nothing is sent anywhere unless you turn on Google Drive sync.</p>
+      <p style="margin-top:8px;color:var(--fg-muted)">Prefer a file? Download <code>vaultx-*-firefox.xpi</code> from the latest GitHub release and open it in Firefox, or build it from source.</p>
     </div>
     <div class="tab-panel" role="tabpanel" id="p-chromium" aria-labelledby="chromium" hidden>
       <div class="steps">
@@ -65,10 +67,11 @@
     </div>
     <div class="tab-panel" role="tabpanel" id="p-android" aria-labelledby="android" hidden>
       <div class="steps">
-        <div class="card step"><h3>Use the Android build</h3><p>Build from the <code>firefox-for-android</code> branch (Firefox for Android 142+).</p></div>
-        <div class="card step"><h3>Install</h3><p>Install it from a custom add-on collection, or run it with <code>web-ext run -t firefox-android</code> for development.</p></div>
+        <div class="card step"><h3>Open the add-on page</h3><p>In Firefox for Android (142+), open <a href="https://addons.mozilla.org/en-US/firefox/addon/vaultx/" rel="noopener">VaultX on addons.mozilla.org</a>.</p></div>
+        <div class="card step"><h3>Add to Firefox</h3><p>Tap <b>Add to Firefox</b>, then <b>Add</b>. VaultX appears in the menu under <b>Extensions</b>.</p></div>
         <div class="card step"><h3>Good to know</h3><p>The Android build has no Google Drive sync, keyboard shortcuts or native companion app.</p></div>
       </div>
+      <div class="btn-row" style="margin-top:18px"><a class="btn btn--primary" href="https://addons.mozilla.org/en-US/firefox/addon/vaultx/" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>Add to Firefox for Android</a></div>
     </div>
     <div class="tab-panel" role="tabpanel" id="p-source" aria-labelledby="source" hidden>
       <p>Requirements: Node 22 and pnpm 10.</p>
